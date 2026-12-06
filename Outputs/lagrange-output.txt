@@ -1,0 +1,5 @@
+Given X values: [1, 2, 3]
+Given Y values: [1, 4, 9]
+Interpolation point: 2.5
+
+Interpolated Value: 6.25
