@@ -70,7 +70,7 @@ To connect theoretical mathematics with practical programming through numerical 
 
 ## Author
 
-mahashwetah
+mahashwetha
 
 ## License
 
